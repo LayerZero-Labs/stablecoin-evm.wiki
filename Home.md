@@ -10,11 +10,11 @@
 | **TokenName** | Bridged USDC (Stargate) |
 | **TokenSymbol** | USDC.e |
 | **Source Repo** | [Circle stablecoin-evm](https://github.com/circlefin/stablecoin-evm) |
-| **Branch** | `claudia/stargate-deployment` (Stargate-specific code) |
+| **Branch** | `stargate-deployment` (Stargate-specific code) |
 | **Standard** | Bridged USDC Standard |
 
 > [!IMPORTANT]
-> Deploy using the `claudia/stargate-deployment` branch. This branch contains the Stargate-specific configuration (e.g., `.env.example.stargate`, Makefile targets) required for Stargate V2 USDC.e deployments.
+> Deploy using the `stargate-deployment` branch. This branch contains the Stargate-specific configuration (e.g., `.env.example.stargate`, Makefile targets) required for Stargate V2 USDC.e deployments.
 
 ---
 
