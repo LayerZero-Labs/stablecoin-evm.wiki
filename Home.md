@@ -2,7 +2,8 @@
 
 ## Overview
 
-**Stargate V2 USDC.e** is a bridged USDC token deployed from Circle’s official [stablecoin-evm](https://github.com/circlefin/stablecoin-evm) repository. It follows the [Bridged USDC Standard](https://circle.com/blog/bridged-usdc-standard) and uses the same FiatToken contracts as native USDC.
+**Stargate V2 USDC.e** is a bridged USDC token deployed from Circle’s official [stablecoin-evm](https://github.com/circlefin/stablecoin-evm) repository. It follows the [Bridged USDC Standard](https://circle.com/blog/bridged-usdc-standard) and uses the same FiatToken contracts as native USDC. This token is used by **StargateV2 OFT** ([StargateV2 repo](https://github.com/stargate-protocol/stargate-v2)) for cross-chain transfers.
+
 
 | | |
 |---|---|
